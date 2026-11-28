@@ -1,4 +1,4 @@
-# veterical-com
+# Veterical
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-veterical-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://veterical.com/
+Veterical provides veterinary practice management software that streamlines appointments, animal patient records, treatment plans, vaccination reminders, billing, inventory, and multi‑clinic team coordination. The platform enables veterinary clinics to manage client communications, schedule services, track medical histories, and handle financial operations efficiently, supporting both single‑location and multi‑site practices with a cloud‑based solution.
+
+**Areas:** Veterinary · Practice Management · Software · Cloud · Healthcare
+
+## Veterical on APIs.io
+
+Everything profiled for Veterical is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/veterical-com/](https://apis.io/providers/veterical-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Veterical Appointments API](https://apis.io/apis/veterical-com/veterical-com-appointments-api/) — The Appointments API from Veterical, for appointments.
+- [Veterical Clients API](https://apis.io/apis/veterical-com/veterical-com-clients-api/) — The Clients API from Veterical, for clients.
+- [Veterical Invoices API](https://apis.io/apis/veterical-com/veterical-com-invoices-api/) — The Invoices API from Veterical, for invoices.
+- [Veterical Patients API](https://apis.io/apis/veterical-com/veterical-com-patients-api/) — The Patients API from Veterical, for patients.
+- [Veterical Payments API](https://apis.io/apis/veterical-com/veterical-com-payments-api/) — The Payments API from Veterical, for payments.
+- [Veterical Vaccinations API](https://apis.io/apis/veterical-com/veterical-com-vaccinations-api/) — The Vaccinations API from Veterical, for vaccinations.
+- [Veterical Webhook subscriptions API](https://apis.io/apis/veterical-com/veterical-com-webhook-subscriptions-api/) — The Webhook subscriptions API from Veterical, for webhook subscriptions.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Veterical Agentic Access](https://apis.io/agentic-access/veterical-com/veterical-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Veterical API Rules](https://apis.io/rules/veterical-com/veterical-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Veterical Authentication](https://apis.io/security/veterical-com/veterical-com-authentication/)
+- [Veterical Domain Security](https://apis.io/security/veterical-com/veterical-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Veterical Plans Pricing](https://apis.io/plans/veterical-com/veterical-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://veterical.com/)
+- [Documentation](https://www.veterical.com/docs/en/)
+- [API reference](https://www.veterical.com/api/)
+- [Pricing](https://www.veterical.com/en/pricing/)
+- [Blog](https://www.veterical.com/blog/en/)
+- [Terms of service](https://www.veterical.com/en/terms-and-conditions/)
+- [Privacy policy](https://www.veterical.com/en/privacy-policy/)
+- [Status](https://www.veterical.com/status)
+
+## API Evangelist rating
+
+**Kin Score 52.5** — developing · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 47.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 61.2 |
+| Access clarity | 40.9 |
+
+**Agent readiness 38.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.8** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/veterical-com/](https://apis.io/providers/veterical-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Veterical: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/veterical-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
